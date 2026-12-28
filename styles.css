@@ -1,0 +1,344 @@
+:root {
+  --ink: #16191f;
+  --muted: #525b6a;
+  --surface: #ffffff;
+  --bg-page: #f4f6f9;
+  --border: #d0d7e2;
+  --brand: #0d7490;
+  --brand-hover: #0a5c73;
+  --on-brand: #ffffff;
+  --focus-ring: #0d7490;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --border-width: 1px;
+  --focus-width: 3px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --text-sm: 0.875rem;
+  --text-meta: 0.9375rem;
+  --text-base: 1rem;
+  --text-price: 1.125rem;
+  --text-lg: 1.25rem;
+  --container-max: 52rem;
+  --print-image-max: 24rem;
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--brand);
+}
+
+a:hover {
+  color: var(--brand-hover);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--space-1);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--brand);
+  color: var(--on-brand);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.site-header {
+  background-color: var(--surface);
+  border-bottom: var(--border-width) solid var(--border);
+  padding: var(--space-4) 0;
+}
+
+.site-brand {
+  display: inline-block;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: var(--space-2);
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li {
+  display: inline-block;
+  margin-right: var(--space-4);
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-list a[aria-current="page"] {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+main {
+  padding: var(--space-8) 0;
+}
+
+h1, h2 {
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-top: 0;
+  margin-bottom: var(--space-6);
+}
+
+.listing-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listing-grid > li {
+  margin-bottom: var(--space-6);
+}
+
+.listing-card {
+  background-color: var(--surface);
+  color: var(--ink);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+}
+
+.card-image {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-4);
+}
+
+.card-category {
+  margin: 0 0 var(--space-1);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.listing-card h2 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+
+.listing-card h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.listing-card h2 a:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}
+
+.card-price,
+.detail-price {
+  margin: 0 0 var(--space-2);
+  color: var(--brand);
+  font-size: var(--text-price);
+  font-weight: 700;
+}
+
+.card-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-meta);
+}
+
+.form-section {
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  background-color: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+}
+
+.form-field {
+  margin-bottom: var(--space-4);
+}
+
+.form-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: var(--space-3) var(--space-6);
+  border: var(--border-width) solid var(--brand);
+  border-radius: var(--radius-sm);
+  background-color: var(--brand);
+  color: var(--on-brand);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-hover);
+  border-color: var(--brand-hover);
+  color: var(--on-brand);
+}
+
+.breadcrumb {
+  margin-bottom: var(--space-4);
+}
+
+.listing-detail {
+  background-color: var(--surface);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-6);
+}
+
+.detail-header {
+  margin-bottom: var(--space-6);
+}
+
+.detail-media {
+  margin: 0 0 var(--space-6);
+}
+
+.detail-image {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-2);
+}
+
+.detail-media figcaption {
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.detail-section {
+  padding-top: var(--space-6);
+  margin-top: var(--space-6);
+  border-top: var(--border-width) solid var(--border);
+}
+
+.detail-specs {
+  margin: 0;
+}
+
+.spec-row {
+  margin-bottom: var(--space-3);
+}
+
+.spec-row dt {
+  font-weight: 700;
+}
+
+.spec-row dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.detail-contact {
+  margin-top: var(--space-4);
+  margin-bottom: 0;
+}
+
+.site-footer {
+  background-color: var(--surface);
+  border-top: var(--border-width) solid var(--border);
+  padding: var(--space-6) 0;
+  color: var(--muted);
+  font-size: var(--text-meta);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media print {
+  body {
+    background-color: var(--surface);
+  }
+
+  .skip-link,
+  .site-nav,
+  .breadcrumb,
+  .detail-contact {
+    display: none;
+  }
+
+  .site-header,
+  .site-footer,
+  .listing-detail {
+    border: 0;
+    padding: var(--space-2) 0;
+  }
+
+  .detail-image {
+    max-width: var(--print-image-max);
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#eaf4f6"/>
+  <rect x="24" y="24" width="552" height="352" rx="16" fill="#ffffff" stroke="#d0d7e2" stroke-width="2"/>
+  <rect x="215" y="74" width="170" height="196" rx="10" fill="#0d7490"/>
+  <rect x="215" y="74" width="26" height="196" rx="6" fill="#0a5c73"/>
+  <rect x="255" y="106" width="108" height="16" rx="4" fill="#ffffff"/>
+  <rect x="255" y="134" width="84" height="10" rx="4" fill="#cce8ef"/>
+  <rect x="255" y="154" width="96" height="10" rx="4" fill="#cce8ef"/>
+  <circle cx="309" cy="214" r="24" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <line x1="297" y1="214" x2="321" y2="214" stroke="#ffffff" stroke-width="4"/>
+  <line x1="309" y1="202" x2="309" y2="226" stroke="#ffffff" stroke-width="4"/>
+  <text x="300" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#16191f">Discrete Mathematics (8th Ed.)</text>
+  <text x="300" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#525b6a">BOOKS · CAMPUSMARKET</text>
+</svg>

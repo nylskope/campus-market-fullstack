@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CampusMarket — Buy and sell textbooks, electronics, and student essentials on campus.">
+  <title>CampusMarket — Buy and sell on campus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">CampusMarket</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">All listings</a></li>
+          <li><a href="#listings">Books</a></li>
+          <li><a href="#listings">Electronics</a></li>
+          <li><a href="#listings">Dorm &amp; study</a></li>
+          <li><a href="#post-listing">Post a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="listings" aria-labelledby="listings-heading">
+      <h1 id="listings-heading">Listings on campus</h1>
+      <p class="section-intro">Second-hand textbooks, gear, and dorm essentials sold directly by students.</p>
+
+      <ul class="listing-grid">
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/textbook-discrete-math.svg"
+              alt="Hardcover Discrete Mathematics and Its Applications 8th Edition textbook with minimal wear"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Books</p>
+              <h2><a href="listing-detail.html">Discrete Mathematics and Its Applications (8th Ed.)</a></h2>
+              <p class="card-price">180,000 VND</p>
+              <p class="card-meta">Seller: Minh Tran · Condition: Good</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/calculator-casio-580.svg"
+              alt="Black Casio fx-580VN X scientific calculator with original slide-on protective cover"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Electronics</p>
+              <h2><a href="listing-detail.html">Casio fx-580VN X Scientific Calculator</a></h2>
+              <p class="card-price">420,000 VND</p>
+              <p class="card-meta">Seller: Lan Nguyen · Condition: Like new</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/lamp-led-desk.svg"
+              alt="Matte white foldable LED study lamp with adjustable brightness on a wooden desk"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Dorm &amp; study</p>
+              <h2><a href="listing-detail.html">Foldable USB-C LED Desk Lamp</a></h2>
+              <p class="card-price">150,000 VND</p>
+              <p class="card-meta">Seller: Huy Pham · Condition: Good</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/stand-aluminum-laptop.svg"
+              alt="Silver foldable aluminum laptop stand raised at a 25-degree ergonomic typing angle"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Electronics</p>
+              <h2><a href="listing-detail.html">Foldable Aluminum Laptop Stand (13–16 inch)</a></h2>
+              <p class="card-price">190,000 VND</p>
+              <p class="card-meta">Seller: Khanh Le · Condition: Like new</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/keyboard-keychron-k2.svg"
+              alt="Compact 75 percent mechanical keyboard with gray keycaps and orange escape key"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Electronics</p>
+              <h2><a href="listing-detail.html">Keychron K2 Mechanical Keyboard (Brown Switch)</a></h2>
+              <p class="card-price">1,150,000 VND</p>
+              <p class="card-meta">Seller: Duc Vo · Condition: Good</p>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="listing-card">
+            <img
+              class="card-image"
+              src="assets/images/chair-dorm-ergonomic.svg"
+              alt="Black mesh-back ergonomic study chair with fixed armrests and rolling casters"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <p class="card-category">Dorm &amp; study</p>
+              <h2><a href="listing-detail.html">Mesh Back Study Chair for Dorm</a></h2>
+              <p class="card-price">550,000 VND</p>
+              <p class="card-meta">Seller: Thao Bui · Condition: Fair</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="post-listing" class="form-section" aria-labelledby="post-heading">
+      <h2 id="post-heading">Post a listing</h2>
+      <p class="section-intro">All fields are required. Meet on campus in a public area when exchanging items.</p>
+
+      <form class="listing-form" action="/api/listings" method="post">
+        <div class="form-field">
+          <label for="title">Title</label>
+          <input
+            id="title"
+            name="title"
+            type="text"
+            required
+            minlength="5"
+            maxlength="80"
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="price">Price (VND)</label>
+          <input
+            id="price"
+            name="price"
+            type="number"
+            required
+            min="0"
+            step="1000"
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="">Choose a category...</option>
+            <option value="books">Books</option>
+            <option value="electronics">Electronics</option>
+            <option value="dorm">Dorm &amp; study</option>
+            <option value="stationery">Stationery</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="condition">Condition</label>
+          <select id="condition" name="condition" required>
+            <option value="">Choose item condition...</option>
+            <option value="like-new">Like new</option>
+            <option value="good">Good</option>
+            <option value="fair">Fair</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Contact email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            inputmode="email"
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="description">Description</label>
+          <textarea
+            id="description"
+            name="description"
+            rows="4"
+            required
+            minlength="10"
+            maxlength="500"
+          ></textarea>
+        </div>
+
+        <button class="btn-primary" type="submit">Post listing</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>CampusMarket — Student marketplace built for 502093 Full-Stack Software Development.</p>
+    </div>
+  </footer>
+</body>
+</html>

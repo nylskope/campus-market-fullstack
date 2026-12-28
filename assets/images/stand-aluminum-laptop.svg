@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#eaf4f6"/>
+  <rect x="24" y="24" width="552" height="352" rx="16" fill="#ffffff" stroke="#d0d7e2" stroke-width="2"/>
+  <line x1="196" y1="248" x2="404" y2="248" stroke="#16191f" stroke-width="12" stroke-linecap="round"/>
+  <line x1="226" y1="244" x2="372" y2="164" stroke="#0d7490" stroke-width="12" stroke-linecap="round"/>
+  <line x1="362" y1="244" x2="362" y2="170" stroke="#525b6a" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="210,164 352,96 368,124 226,192" fill="#cce8ef" stroke="#0d7490" stroke-width="4"/>
+  <text x="300" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#16191f">Aluminum Laptop Stand (13–16")</text>
+  <text x="300" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#525b6a">ELECTRONICS · CAMPUSMARKET</text>
+</svg>

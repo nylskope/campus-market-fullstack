@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#eaf4f6"/>
+  <rect x="24" y="24" width="552" height="352" rx="16" fill="#ffffff" stroke="#d0d7e2" stroke-width="2"/>
+  <rect x="246" y="76" width="108" height="106" rx="18" fill="#0d7490"/>
+  <rect x="260" y="92" width="80" height="74" rx="10" fill="#cce8ef"/>
+  <rect x="234" y="192" width="132" height="22" rx="8" fill="#16191f"/>
+  <line x1="300" y1="214" x2="300" y2="256" stroke="#525b6a" stroke-width="10"/>
+  <line x1="246" y1="256" x2="354" y2="256" stroke="#16191f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="246" cy="264" r="7" fill="#525b6a"/>
+  <circle cx="300" cy="264" r="7" fill="#525b6a"/>
+  <circle cx="354" cy="264" r="7" fill="#525b6a"/>
+  <text x="300" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#16191f">Mesh Back Study Chair for Dorm</text>
+  <text x="300" y="340" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#525b6a">DORM &amp; STUDY · CAMPUSMARKET</text>
+</svg>
